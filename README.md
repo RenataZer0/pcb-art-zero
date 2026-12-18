@@ -23,11 +23,11 @@
 
 * **`v1-with-jlc/`**（含 `JLCJLCJLCJLC` 客编占位符）
   * `eda-project/`：嘉立创 EDA 专业版工程（`.eprj3` 入口文件及同级数据目录）
-  * `gerber/`：可直接上传下单的 `Gerber_with_jlc.zip` 压缩包
+  * `gerber/`：可直接上传下单的 `v1-with-jlc/gerber/Zer0_Renata_65x95mm_JLCPCB_Gerber_With_JLCJLCJLCJLC.zip` 压缩包
   * `layers-png/`：各图层 PNG 导出图（丝印、阻焊开窗、线路等）
 * **`v2-clean-no-jlc/`**（纯净版，无客编占位符）
   * `eda-project/`：嘉立创 EDA 专业版工程（`.eprj3` 入口文件及同级数据目录）
-  * `gerber/`：可直接上传下单的 `Gerber_clean.zip` 压缩包
+  * `gerber/`：可直接上传下单的 `v2-clean-no-jlc/gerber/Zer0_Renata_65x95mm_JLCPCB_Gerber.zip` 压缩包
   * `layers-png/`：各图层 PNG 导出图
 * **`docs/`**：3D 渲染图、实物效果展示图
 * **`README.md`**：项目说明文档
@@ -63,7 +63,22 @@
 
 ---
 
-## 开源与免责声明
 
-* 本项目设计文件仅供个人学习、交流与非商业复刻打样使用，请勿直接用于商业售卖。
-* 打样前请务必在嘉立创下单页面的 **Gerber 查看器 / 3D 预览** 中再次核对尺寸、开窗及丝印效果。
+## 关于本项目 / About
+
+本项目为《龙族》主题**纯装饰性无源艺术 PCB**（65×95mm，双层板，FR-4 1.6mm，哑黑阻焊、沉金、白色丝印）。
+板面**不包含任何电子元器件、走线电路或电源接口**，无需 BOM、钢网及 SMT 贴片，不涉及电气/ESD 保护设计。
+
+## 文件说明（Gerber）
+
+- **含客编占位打样版（`v1-with-jlc/`）**：`v1-with-jlc/gerber/Zer0_Renata_65x95mm_JLCPCB_Gerber_With_JLCJLCJLCJLC.zip`
+- **无客编纯净版（`v2-clean-no-jlc/`）**：`v2-clean-no-jlc/gerber/Zer0_Renata_65x95mm_JLCPCB_Gerber.zip`
+
+> 注：下单前请务必在嘉立创 Gerber 查看器与 3D 预览中确认尺寸、开窗与丝印方向。
+
+## 开源协议与免责声明 / License & Disclaimer
+
+- 本仓库原创 PCB 版面与文档基于 **[CC BY-NC-SA 4.0](LICENSE)** 开源：**保留署名**（`RenataZer0` 及本仓库链接）、**禁止商用**、**演绎作品须采用相同协议**。
+- 本项目为**非官方《龙族》同人二创作品**，原作相关角色与知识产权归原作者及官方所有，详见 [NOTICE](NOTICE)。
+- 所有文件按“现状（AS IS）”提供，仅供个人学习、交流与非商业打样收藏，请勿直接用于商业售卖或去署名倒卖。
+- *This is an unofficial, non-commercial fan-art PCB project inspired by Dragon Raja (《龙族》). Original layout and docs by RenataZer0 are licensed under CC BY-NC-SA 4.0; third-party IP belongs to its respective owners. Files are provided "as is".*
